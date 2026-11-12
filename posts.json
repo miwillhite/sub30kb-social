@@ -52,5 +52,24 @@
   "caption":"Heavy 5-3-2. The heaviest bell you own, 5 rounds, under 10 minutes.\n\n5 swings\n3 cleans\n2 presses\nSwitch hands. That's a round.\n\nRest as much as you need between rounds. This is strength work, not cardio; the clock is just a cap.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
  {"id":"2026-11-14-cue","date":"2026-11-14","type":"cue","tag":"Press",
   "line_a":"Crush the handle.","line_b":"A loose grip is a loose press.",
-  "caption":"Squeeze the handle like you're trying to leave fingerprints in it. The whole arm fires and the press gets lighter.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
+  "caption":"Squeeze the handle like you're trying to leave fingerprints in it. The whole arm fires and the press gets lighter.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+
+ {"id":"2026-11-16-card","date":"2026-11-16","type":"card","headline":"Furious<br>4's",
+  "tags":["Sub 20","Heavy","Full","1 bell"],
+  "moves":[["Cleans","4"],["High pulls","4"],["Snatches","4"]],
+  "instruction_lead":"6 rounds.","instruction_rest":"Left, then right. Rest 60–90s.",
+  "caption":"Furious 4's. 6 rounds, about 15 minutes, one heavy bell.\n\n4 cleans\n4 high pulls\n4 snatches\nLeft side, then right. Rest 60–90 seconds.\n\nAll three come off the same hinge. When the snatches start getting sloppy, take the full 90.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-11-18-carousel","date":"2026-11-18","type":"carousel","headline":"Starting<br>Day","short":"Starting Day","hero":"20",
+  "tags":["Sub 20","Med","Full","1 bell"],
+  "moves":[["Snatch","5/5","Punch your hand through at the top so the bell lands soft, not on your wrist."],["Row","4/4","Flat back. Pull the elbow to your hip, don't twist to cheat it up."],["Hang clean","4/4","Start from the hang, not the floor. Hips drive it, bell stays close."],["Squat","4/4","Heels down, knees out. Stand all the way up every rep."]],
+  "save_line":"5 rounds, each side. Rest as needed between rounds. One medium bell.",
+  "caption":"Starting Day. One bell, 5 rounds, about 20 minutes.\n\n5 snatches\n4 rows\n4 hang cleans\n4 squats\nEach side. That's a round.\n\nNothing in here you haven't done before. Medium bell, steady pace, no rushing the snatches.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-11-20-sub10","date":"2026-11-20","type":"sub10","hero":"10","format":"every 2 min<br>5 rounds",
+  "needs_test":true,
+  "tags":["Sub 10","Med","Full","1 bell"],
+  "moves":[["Two-hand swings","10"],["Goblet squats","5"],["Push-ups","5"]],
+  "caption":"Every 2 minutes for 10 minutes. One medium bell.\n\n10 two-hand swings\n5 goblet squats\n5 push-ups\nRest whatever's left of the 2 minutes.\n\nA round should take about a minute. Use the rest. You'll want it by round four.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-11-21-cue","date":"2026-11-21","type":"cue","tag":"Rack",
+  "line_a":"The rack is a rest position.","line_b":"Elbow on your ribs, wrist straight.",
+  "caption":"If you can't stand in the rack for a few easy breaths, your cleans will keep banging your wrist. Fix the rack first and everything that starts there gets easier.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
 ]
