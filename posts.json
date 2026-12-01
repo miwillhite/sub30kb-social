@@ -90,5 +90,18 @@
   "caption":"10 minutes, 5 rounds. One medium bell.\n\n10 single-arm swings each side\n10 goblet squats\n30s plank\nGo again.\n\nAbout 2 minutes a round if you keep moving. Good for the morning after Thanksgiving.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
  {"id":"2026-11-28-cue","date":"2026-11-28","type":"cue","tag":"Lunge",
   "line_a":"Step long, drop straight down.","line_b":"Back knee to the floor, front heel stays put.",
-  "caption":"Short steps dump all the load on your front knee. Step out far enough that the front shin stays close to vertical, then lower the back knee straight down.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
+  "caption":"Short steps dump all the load on your front knee. Step out far enough that the front shin stays close to vertical, then lower the back knee straight down.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+
+ {"id":"2026-12-02-carousel","date":"2026-12-02","type":"carousel","headline":"Single KB<br>Complex Heavy","short":"Single KB Complex","hero":"25",
+  "tags":["Sub 30","Heavy","Full","1 bell"],
+  "moves":[["Swings","5","Hike it back, then snap the hips. The bell floats, your arms just hold on."],["Push press","5","Small dip, drive with the legs. Lock it out overhead, biceps by your ear."],["Rows","5","Flat back, pull to the hip. Don't twist to get it up."],["Squats","5","Bell tight to your chest. Sit between your heels, stand all the way up."],["Burpees","15","No hop. Chest down, feet in, stand up. Keep a pace you can hold."]],
+  "save_line":"5 to 6 rounds. One heavy bell, about 25 minutes.",
+  "caption":"Single KB Complex, Heavy. One bell, 5 to 6 rounds, about 25 minutes.\n\n5 swings\n5 push press\n5 rows\n5 squats\n15 burpees, no hop\nThat's a round.\n\nLow reps with a heavy bell, then the burpees take whatever's left. Rest when you need it, not on a timer.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-04-sub10","date":"2026-12-04","type":"sub10","hero":"10","format":"5 rounds<br>keep moving","needs_test":true,
+  "tags":["Sub 10","Med","Full","1 bell"],
+  "moves":[["Cleans","5/5"],["Push press","5/5"],["Goblet squats","10"]],
+  "caption":"10 minutes, 5 rounds. One medium bell.\n\n5 cleans each side\n5 push press each side\n10 goblet squats\nGo again.\n\nAbout 2 minutes a round. If you finish early, the bell was too light.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-06-mantra","date":"2026-12-06","type":"mantra",
+  "line_html":"Just get<br>to the<br><span class=\"acc\">garage.</span>",
+  "caption":"Most days the hard part is the walk out there. Open the door, pick up the bell, and the rest takes care of itself.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
 ]
