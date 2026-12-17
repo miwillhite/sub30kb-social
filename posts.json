@@ -103,5 +103,25 @@
   "caption":"10 minutes, 5 rounds. One medium bell.\n\n5 cleans each side\n5 push press each side\n10 goblet squats\nGo again.\n\nAbout 2 minutes a round. If you finish early, the bell was too light.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
  {"id":"2026-12-06-mantra","date":"2026-12-06","type":"mantra",
   "line_html":"Just get<br>to the<br><span class=\"acc\">garage.</span>",
-  "caption":"Most days the hard part is the walk out there. Open the door, pick up the bell, and the rest takes care of itself.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
+  "caption":"Most days the hard part is the walk out there. Open the door, pick up the bell, and the rest takes care of itself.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+
+ {"id":"2026-12-21-card","date":"2026-12-21","type":"card","headline":"Cleans +<br>Burpees","hero":"25",
+  "tags":["Sub 30","Med","Full","1 bell"],
+  "moves":[["Cleans (left)","5"],["Push-ups","10"],["Cleans (right)","5"],["Burpees","10"]],
+  "instruction_lead":"7 to 10 rounds.",
+  "instruction_rest":"Rest 30 to 60s between rounds.",
+  "caption":"Cleans + Burpees. 7 to 10 rounds, one medium bell.\n\n5 cleans, left\n10 push-ups\n5 cleans, right\n10 burpees\nRest 30 to 60s. That's a round.\n\nStart at seven. Add rounds when seven stops being hard.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-23-carousel","date":"2026-12-23","type":"carousel","headline":"Single KB<br>Circuit","short":"Single KB Circuit","hero":"20",
+  "tags":["Sub 20","Med","Full","1 bell"],
+  "moves":[["Push press","8/8","Dip and drive with the legs. Let the bell lock out overhead instead of grinding it up."],["Goblet squat","8/8","Elbows inside the knees at the bottom. Chest up, stand all the way up."],["Swings","15","Hinge, don't squat. Snap the hips and let the bell float to chest height."],["Curls","8","Hold it by the horns. Elbows pinned to your sides, no help from the hips."],["Farmers hike","30s","30 seconds each hand. Stand tall, shoulders level, don't lean away from the bell."]],
+  "save_line":"4 to 5 rounds. One medium bell, about 20 minutes.",
+  "caption":"Single KB Circuit. One bell, 4 to 5 rounds, about 20 minutes.\n\n8 push press each side\n8/8 goblet squats\n15 swings\n8 curls\n30s farmers hike each hand\nThat's a round.\n\nFive moves, nothing technical. Rest when you need it and keep the swings crisp.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-25-sub10","date":"2026-12-25","type":"sub10","hero":"10","format":"5 rounds<br>keep moving","needs_test":true,
+  "tags":["Sub 10","Med","Full","1 bell"],
+  "moves":[["Deadlifts","10"],["Bent over rows","8/8"],["Halos","5/5"]],
+  "caption":"10 minutes, 5 rounds. One medium bell.\n\n10 deadlifts\n8 bent over rows each side\n5 halos each direction\nGo again.\n\nAbout 2 minutes a round. Nothing fancy, just enough to say you trained today.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-26-cue","date":"2026-12-26","type":"cue","tag":"Clean",
+  "line_a":"Keep the bell close.",
+  "line_b":"Zip it up, then punch your hand through.",
+  "caption":"If the clean bangs your forearm, the bell is swinging out wide and flipping over. Keep the elbow close on the way up and slide your hand around the handle at the top.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
 ]
