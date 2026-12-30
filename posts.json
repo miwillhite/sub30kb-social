@@ -123,5 +123,17 @@
  {"id":"2026-12-26-cue","date":"2026-12-26","type":"cue","tag":"Clean",
   "line_a":"Keep the bell close.",
   "line_b":"Zip it up, then punch your hand through.",
-  "caption":"If the clean bangs your forearm, the bell is swinging out wide and flipping over. Keep the elbow close on the way up and slide your hand around the handle at the top.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
+  "caption":"If the clean bangs your forearm, the bell is swinging out wide and flipping over. Keep the elbow close on the way up and slide your hand around the handle at the top.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2026-12-30-carousel","date":"2026-12-30","type":"carousel","headline":"4x10<br>Circuit","short":"4x10 Circuit","hero":"20",
+  "tags":["Sub 20","Med","Full","1 bell"],
+  "moves":[["High pull","10","Hinge first, then pull. Elbow goes high and back, bell stays close."],["Row","10","Flat back. Pull the elbow to your hip and lower it slow."],["Deadlift","10","Bell between your feet. Push the floor away, stand tall, don't lean back."],["Thruster","10","Squat with the bell racked, then drive straight up into the press. No pause."],["Farmers march","30s","Bell at your side, knees up. Stand tall and don't let it pull you over."]],
+  "save_line":"4 rounds. One medium to heavy bell, about 20 minutes.",
+  "caption":"4x10 Circuit. One bell, 4 rounds, about 20 minutes.\n\n10 high pulls\n10 rows\n10 deadlifts\n10 thrusters\n30s farmers march\nThat's a round.\n\nTens all the way down. Pick a bell you can thrust ten times without grinding. Credit @rclivestrongfit.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2027-01-01-sub10","date":"2027-01-01","type":"sub10","hero":"10","format":"every 2 min<br>5 rounds","needs_test":true,
+  "tags":["Sub 10","Med","Full","1 bell"],
+  "moves":[["Two-hand swings","15"],["Goblet reverse lunges","5/5"],["Push-ups","8"]],
+  "caption":"Every 2 minutes for 10 minutes. One medium bell.\n\n15 two-hand swings\n5 goblet reverse lunges each side\n8 push-ups\nRest whatever's left of the 2 minutes.\n\nA round should take a little over a minute. If you stop getting rest by round three, drop the push-ups to five.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2027-01-03-mantra","date":"2027-01-03","type":"mantra",
+  "line_html":"Ten minutes<br>still<br><span class=\"acc\">counts.</span>",
+  "caption":"Some weeks you get thirty minutes. Some weeks you get ten. Do the ten. It adds up faster than skipping does.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
 ]
