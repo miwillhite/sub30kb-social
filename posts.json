@@ -135,5 +135,12 @@
   "caption":"Every 2 minutes for 10 minutes. One medium bell.\n\n15 two-hand swings\n5 goblet reverse lunges each side\n8 push-ups\nRest whatever's left of the 2 minutes.\n\nA round should take a little over a minute. If you stop getting rest by round three, drop the push-ups to five.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
  {"id":"2027-01-03-mantra","date":"2027-01-03","type":"mantra",
   "line_html":"Ten minutes<br>still<br><span class=\"acc\">counts.</span>",
-  "caption":"Some weeks you get thirty minutes. Some weeks you get ten. Do the ten. It adds up faster than skipping does.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
+  "caption":"Some weeks you get thirty minutes. Some weeks you get ten. Do the ten. It adds up faster than skipping does.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2027-01-08-sub10","date":"2027-01-08","type":"sub10","hero":"10","format":"5 rounds<br>keep moving","needs_test":true,
+  "tags":["Sub 10","Med","Full","1 bell"],
+  "moves":[["Swings","15"],["Floor press","8/8"],["Reverse lunges","5/5"]],
+  "caption":"10 minutes, 5 rounds. One medium bell.\n\n15 swings\n8 floor press each side\n5 reverse lunges each side\nGo again.\n\nAbout 2 minutes a round. Down for the press, up for the lunges, back to the bell.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"},
+ {"id":"2027-01-09-cue","date":"2027-01-09","type":"cue","tag":"Row",
+  "line_a":"Pull to your hip.","line_b":"Flat back, elbow close, lower it slow.",
+  "caption":"Most bad rows are a curl with a shrug on top. Drive the elbow back toward your hip instead of lifting the bell to your chest, then take your time on the way down.\n\n#kettlebell #garagegym #kettlebellworkout #homeworkout #subthirtykb"}
 ]
